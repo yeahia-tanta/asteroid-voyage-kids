@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "What is Juno classified as?",
+    "options": ["Asteroid", "Planet", "Star", "Comet"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "In which region of the solar system is Juno located?",
+    "options": ["Kuiper Belt", "Asteroid Belt", "Oort Cloud", "Near Earth"],
+    "answer": "Asteroid Belt"
+  },
+  {
+    "question": "What shape is Juno roughly?",
+    "options": ["Spherical", "Potato-shaped", "Disk", "Ring"],
+    "answer": "Potato-shaped"
+  },
+  {
+    "question": "What is the main composition of most asteroids like Juno?",
+    "options": ["Rock and metal", "Gas", "Ice", "Plasma"],
+    "answer": "Rock and metal"
+  },
+  {
+    "question": "What is the typical orbital path of Juno?",
+    "options": ["Around the Sun", "Around Jupiter", "Around Saturn", "Around Earth"],
+    "answer": "Around the Sun"
+  }
+]

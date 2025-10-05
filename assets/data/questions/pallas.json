@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "2 Pallas is a?",
+    "options": ["Asteroid", "Planet", "Moon", "Star"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "Where does Pallas orbit?",
+    "options": ["Asteroid Belt", "Kuiper Belt", "Oort Cloud", "Near Earth"],
+    "answer": "Asteroid Belt"
+  },
+  {
+    "question": "Asteroids orbit around?",
+    "options": ["The Sun", "Earth", "Mars", "Venus"],
+    "answer": "The Sun"
+  },
+  {
+    "question": "Asteroids are usually made of?",
+    "options": ["Rock", "Gas", "Plasma", "Water"],
+    "answer": "Rock"
+  },
+  {
+    "question": "Is Pallas bigger than Earth?",
+    "options": ["No", "Yes"],
+    "answer": "No"
+  }
+]

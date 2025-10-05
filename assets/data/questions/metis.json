@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "9 Metis is a?",
+    "options": ["Asteroid", "Planet", "Comet", "Star"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "Metis is located in the?",
+    "options": ["Asteroid Belt", "Kuiper Belt", "Oort Cloud", "Near Earth"],
+    "answer": "Asteroid Belt"
+  },
+  {
+    "question": "Asteroids like Metis orbit?",
+    "options": ["The Sun", "Earth", "Jupiter", "Saturn"],
+    "answer": "The Sun"
+  },
+  {
+    "question": "Metis is mostly composed of?",
+    "options": ["Rock and metal", "Gas", "Plasma", "Ice"],
+    "answer": "Rock and metal"
+  },
+  {
+    "question": "Is Metis bigger than Earth?",
+    "options": ["No", "Yes"],
+    "answer": "No"
+  }
+]

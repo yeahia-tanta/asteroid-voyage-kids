@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "6 Hebe is a?",
+    "options": ["Asteroid", "Planet", "Moon", "Star"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "Where is Hebe located?",
+    "options": ["Asteroid Belt", "Kuiper Belt", "Oort Cloud", "Near Earth"],
+    "answer": "Asteroid Belt"
+  },
+  {
+    "question": "Asteroids orbit which star?",
+    "options": ["The Sun", "Sirius", "Polaris", "Vega"],
+    "answer": "The Sun"
+  },
+  {
+    "question": "What are asteroids made of?",
+    "options": ["Rock and metal", "Gas", "Plasma", "Ice"],
+    "answer": "Rock and metal"
+  },
+  {
+    "question": "Is Hebe larger than the Moon?",
+    "options": ["No", "Yes"],
+    "answer": "No"
+  }
+]

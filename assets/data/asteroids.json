@@ -1,0 +1,65 @@
+﻿[
+  {
+    "id": "juno",
+    "title": "3 Juno",
+    "image": "assets/images/asteroids/juno.png",
+    "level": 1,
+    "minScore": 30
+  },
+  {
+    "id": "sylvia",
+    "title": "87 Sylvia",
+    "image": "assets/images/asteroids/sylvia.png",
+    "level": 2,
+    "minScore": 30
+  },
+  {
+    "id": "iris",
+    "title": "7 Iris",
+    "image": "assets/images/asteroids/iris.png",
+    "level": 3,
+    "minScore": 30
+  },
+  {
+    "id": "vesta",
+    "title": "4 Vesta",
+    "image": "assets/images/asteroids/vesta.png",
+    "level": 4,
+    "minScore": 30
+  },
+  {
+    "id": "pallas",
+    "title": "2 Pallas",
+    "image": "assets/images/asteroids/pallas.png",
+    "level": 5,
+    "minScore": 30
+  },
+  {
+    "id": "ennomia",
+    "title": "15 Ennomia",
+    "image": "assets/images/asteroids/ennomia.png",
+    "level": 6,
+    "minScore": 30
+  },
+  {
+    "id": "cybele",
+    "title": "65 Cybele",
+    "image": "assets/images/asteroids/cybele.png",
+    "level": 7,
+    "minScore": 30
+  },
+  {
+    "id": "metis",
+    "title": "9 Metis",
+    "image": "assets/images/asteroids/metis.png",
+    "level": 8,
+    "minScore": 30
+  },
+  {
+    "id": "hebe",
+    "title": "6 Hebe",
+    "image": "assets/images/asteroids/hebe.png",
+    "level": 9,
+    "minScore": 30
+  }
+]

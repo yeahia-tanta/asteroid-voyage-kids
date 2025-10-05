@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "15 Ennomia is classified as?",
+    "options": ["Asteroid", "Comet", "Planet", "Star"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "Where is Ennomia located?",
+    "options": ["Asteroid Belt", "Kuiper Belt", "Oort Cloud", "Near Earth"],
+    "answer": "Asteroid Belt"
+  },
+  {
+    "question": "Asteroids orbit which body?",
+    "options": ["The Sun", "The Moon", "Mars", "Jupiter"],
+    "answer": "The Sun"
+  },
+  {
+    "question": "Do asteroids shine like stars?",
+    "options": ["No", "Yes"],
+    "answer": "No"
+  },
+  {
+    "question": "Asteroids reflect?",
+    "options": ["Sunlight", "Their own light"],
+    "answer": "Sunlight"
+  }
+]

@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "What type of object is 4 Vesta?",
+    "options": ["Asteroid", "Planet", "Star", "Moon"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "Where is Vesta located?",
+    "options": ["Asteroid Belt", "Kuiper Belt", "Oort Cloud", "Near Earth"],
+    "answer": "Asteroid Belt"
+  },
+  {
+    "question": "Vesta is known for being?",
+    "options": ["One of the largest asteroids", "A gas planet", "A star", "A comet"],
+    "answer": "One of the largest asteroids"
+  },
+  {
+    "question": "What does Vesta orbit?",
+    "options": ["The Sun", "Earth", "Jupiter", "Mars"],
+    "answer": "The Sun"
+  },
+  {
+    "question": "Do asteroids like Vesta have atmospheres?",
+    "options": ["No", "Yes"],
+    "answer": "No"
+  }
+]

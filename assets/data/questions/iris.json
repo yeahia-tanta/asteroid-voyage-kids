@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "7 Iris is a type of?",
+    "options": ["Asteroid", "Planet", "Comet", "Star"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "Does Iris orbit in the Asteroid Belt?",
+    "options": ["Yes", "No"],
+    "answer": "Yes"
+  },
+  {
+    "question": "Asteroids orbit which star?",
+    "options": ["The Sun", "Sirius", "Polaris", "Betelgeuse"],
+    "answer": "The Sun"
+  },
+  {
+    "question": "What are asteroids mostly made of?",
+    "options": ["Rock and metal", "Gas", "Plasma", "Clouds"],
+    "answer": "Rock and metal"
+  },
+  {
+    "question": "Are asteroids natural or artificial?",
+    "options": ["Natural", "Artificial"],
+    "answer": "Natural"
+  }
+]

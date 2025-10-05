@@ -1,0 +1,27 @@
+﻿[
+  {
+    "question": "65 Cybele is a?",
+    "options": ["Asteroid", "Planet", "Star", "Comet"],
+    "answer": "Asteroid"
+  },
+  {
+    "question": "Where does Cybele orbit?",
+    "options": ["Asteroid Belt", "Kuiper Belt", "Oort Cloud", "Near Earth"],
+    "answer": "Asteroid Belt"
+  },
+  {
+    "question": "What is Cybele mainly made of?",
+    "options": ["Rock", "Gas", "Ice", "Plasma"],
+    "answer": "Rock"
+  },
+  {
+    "question": "Does Cybele orbit the Sun?",
+    "options": ["Yes", "No"],
+    "answer": "Yes"
+  },
+  {
+    "question": "Are asteroids smaller than stars?",
+    "options": ["Yes", "No"],
+    "answer": "Yes"
+  }
+]
